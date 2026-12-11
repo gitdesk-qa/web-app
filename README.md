@@ -1,2 +1,3 @@
 # web-app
-Git Desk test fixtures [gitdesk-fixture]
+
+Fixture project of Git Desk's real-service tests. Nothing here is real. [gitdesk-fixture]
